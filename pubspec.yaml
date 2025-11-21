@@ -1,0 +1,58 @@
+name: grad_test
+description: "Soft app blocker MVP project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI icons
+  cupertino_icons: ^1.0.8
+
+  # 🔔 Local notifications for reminders and journaling
+  flutter_local_notifications: ^19.5.0
+
+  # ⚙️ Background service (keeps your monitor alive)
+  flutter_background_service: ^5.1.0
+
+  # 🧱 Overlay to show block screen
+  flutter_overlay_window: ^0.5.0
+
+  # 📊 Usage stats to track screen time
+  usage_stats: ^1.0.2
+
+  # 👀 Accessibility service for detecting app changes
+  flutter_accessibility_service: ^1.0.0
+
+  # 💾 Local storage for limits & data
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  path_provider: ^2.1.3
+
+  android_intent_plus: ^6.0.0
+
+
+  # 📱 Permission handling utilities
+  permission_handler: ^12.0.1
+
+  # 🧠 State management (optional but useful)
+  provider: ^6.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+dependency_overrides:
+  characters: ^1.4.1
+  material_color_utilities: ^0.13.0
+  meta: ^1.17.0
+  test_api: ^0.7.7
